@@ -54,6 +54,20 @@ Github
 
 2.Add the notifications icon and your image in the corner of the page and the recently opened tabs below the search bars of Google as shown in the ImageI
 
+![](https://github.com/SarikaReddyKota/web-programming/blob/master/ICP2/Documentation/google.1.PNG)
+![](https://github.com/SarikaReddyKota/web-programming/blob/master/ICP2/Documentation/google.2.PNG)
+
+**CSS:**
+
+![](https://github.com/SarikaReddyKota/web-programming/blob/master/ICP2/Documentation/Google.4.PNG)
+![](https://github.com/SarikaReddyKota/web-programming/blob/master/ICP2/Documentation/stylecss.PNG)
+![](https://github.com/SarikaReddyKota/web-programming/blob/master/ICP2/Documentation/stylecss.2.PNG)
+
+**OUTPUT:**
+
+![](https://github.com/SarikaReddyKota/web-programming/blob/master/ICP2/Documentation/Notification%20code.png)
+![](https://github.com/SarikaReddyKota/web-programming/blob/master/ICP2/Documentation/Css%20task2_output.PNG)
+
 3.As shown in the Image II, create a 'cube-shaped color grid' using HTML <div>, <span> elements and CSS elements
 * Each color grid should be 70 × 70
 * The cube should be center aligned
