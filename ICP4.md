@@ -2,7 +2,13 @@
 
 ## **Introduction:**
 
+object-oriented JavaScript along with jQuery. We also learn how to access APIs using jQuery
+
 ## **Software Reqquired**
+
+* Webstrom IDE
+
+* Github
 
 ## **Implementation:**
 
