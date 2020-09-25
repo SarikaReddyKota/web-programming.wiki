@@ -52,6 +52,8 @@ Github
 
 **Typescript code:**
 
+* There is a FUNTION " onClickSubmit " to start the counter.
+
 ![](https://github.com/SarikaReddyKota/web-programming/blob/master/ICP5/Documentation/timer_ts.PNG)
 
 **Combined Code:**
