@@ -40,9 +40,9 @@ deleteBook() function will be called from book-edit which will be hit service in
 
 ![](https://github.com/SarikaReddyKota/web-programming/blob/master/ICP7/Documentation/Output.PNG)
 
-![](https://github.com/SarikaReddyKota/web-programming/blob/master/ICP7/Documentation/Output2.PNG)
-
 ![](https://github.com/SarikaReddyKota/web-programming/blob/master/ICP7/Documentation/Output3.PNG)
+
+![](https://github.com/SarikaReddyKota/web-programming/blob/master/ICP7/Documentation/Output2.PNG)
 
 ![](https://github.com/SarikaReddyKota/web-programming/blob/master/ICP7/Documentation/4.PNG)
 
