@@ -24,7 +24,11 @@ Github
 
 * Adding internet permission in AndroidManifest.xml file
 
-* Login- Code & Layout:
+**Activity_home.xml:**
+
+![](https://github.com/SarikaReddyKota/web-programming/blob/master/ICP8/Documentation/6.PNG)
+
+* **Login- Code & Layout:**
 
 * Called mylogin() function where it checks-
 
