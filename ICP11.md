@@ -38,32 +38,32 @@ Modify the AudioRecordingActivityclass to record and reply the audio
 
 4.Storage:
 
-Modify the StorageActivityclass to store and display the stored text**
+Modify the StorageActivityclass to store and display the stored text
 
 ![](https://github.com/SarikaReddyKota/web-programming/blob/master/ICP11/Documentation/7.PNG)
 
 ## **OUTPUT:**
 
-**Main screen:**
+### **Main screen:**
 
 ![](https://github.com/SarikaReddyKota/web-programming/blob/master/ICP11/Documentation/Op1.PNG)
 
-**Google Location:**
+### **Google Location:**
 
 ![](https://github.com/SarikaReddyKota/web-programming/blob/master/ICP11/Documentation/op2.PNG)
 
-**Camera:**
-
-![](https://github.com/SarikaReddyKota/web-programming/blob/master/ICP11/Documentation/op3.PNG)
+### **Camera:**
 
 ![](https://github.com/SarikaReddyKota/web-programming/blob/master/ICP11/Documentation/op4.PNG)
 
-**Audio:**
+![](https://github.com/SarikaReddyKota/web-programming/blob/master/ICP11/Documentation/op3.PNG)
+
+### **Audio:**
 
 ![](https://github.com/SarikaReddyKota/web-programming/blob/master/ICP11/Documentation/op5.PNG)
 
 ![](https://github.com/SarikaReddyKota/web-programming/blob/master/ICP11/Documentation/OP6.PNG)
 
-**Storage:**
+### **Storage:**
 
 ![](https://github.com/SarikaReddyKota/web-programming/blob/master/ICP11/Documentation/Op7.PNG)
