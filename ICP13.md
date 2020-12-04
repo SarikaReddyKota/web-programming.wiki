@@ -8,7 +8,7 @@ To Create a Medical Assistant Application .
 
 ## **Programming Elements:**
 
-1. Use the layout given in the second use case speech to text.
+1.Use the layout given in the second use case speech to text.
 
 2.As soon as the app opens,it should say hello
 
