@@ -40,9 +40,9 @@ Github desktop.
 
 ## **Output:**
 
-![](https://github.com/SarikaReddyKota/web-programming/blob/master/ICP13/Documentation/output1.jpeg)
-
 ![](https://github.com/SarikaReddyKota/web-programming/blob/master/ICP13/Documentation/output2.jpeg)
+
+![](https://github.com/SarikaReddyKota/web-programming/blob/master/ICP13/Documentation/output1.jpeg)
 
 
 
