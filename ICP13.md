@@ -32,3 +32,17 @@ Github desktop.
 
 ## **Implementation:**
 
+![](https://github.com/SarikaReddyKota/web-programming/blob/master/ICP13/Documentation/1.PNG)
+
+![](https://github.com/SarikaReddyKota/web-programming/blob/master/ICP13/Documentation/2.PNG)
+
+![](https://github.com/SarikaReddyKota/web-programming/blob/master/ICP13/Documentation/3.PNG)
+
+## **Output:**
+
+![](https://github.com/SarikaReddyKota/web-programming/blob/master/ICP13/Documentation/output1.jpeg)
+
+![](https://github.com/SarikaReddyKota/web-programming/blob/master/ICP13/Documentation/output2.jpeg)
+
+
+
